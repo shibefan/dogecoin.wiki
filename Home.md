@@ -8,4 +8,4 @@ OP_RETURN lets us add provably unspendable transactions with some arbitrary data
     Dogecoin Core version v1.14.2.0-ga502d8007
     [...]
 
-reate an transaction and you'll find the version inside, see e.g. https://blockchair.com/dogecoin/transaction/794869adde30bf63bc28a171f25a427f3f78b250f7731ad927240eb3b51cfc30
+Create a transaction and you'll find the version inside, see e.g. https://blockchair.com/dogecoin/transaction/794869adde30bf63bc28a171f25a427f3f78b250f7731ad927240eb3b51cfc30
